@@ -2,150 +2,208 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maria Liaqat | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maria Liaqat | Software Engineering Portfolio</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f3ff;
-            color: #252044;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #faf9ff;
+    color: #292044;
+    line-height: 1.7;
+}
 
-        header {
-            background: #29204f;
-            color: white;
-            padding: 22px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-        }
+header {
+    background: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 12px #ddd;
+    z-index: 10;
+}
 
-        header h2 {
-            color: #c4b5fd;
-        }
+.logo {
+    color: #7650bd;
+    font-size: 24px;
+    font-weight: bold;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 10px;
-        }
+nav a {
+    text-decoration: none;
+    color: #292044;
+    margin-left: 20px;
+    font-size: 14px;
+}
 
-        .hero {
-            text-align: center;
-            padding: 100px 20px;
-            background: linear-gradient(135deg, #29204f, #7656bd);
-            color: white;
-        }
+nav a:hover {
+    color: #8055cc;
+}
 
-        .hero h1 {
-            font-size: 42px;
-            margin-bottom: 15px;
-        }
+.hero {
+    min-height: 520px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #33235e, #8057c7);
+    color: white;
+}
 
-        .hero p {
-            font-size: 18px;
-            margin-bottom: 25px;
-        }
+.hero h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
 
-        .btn {
-            background: #c4b5fd;
-            color: #29204f;
-            padding: 12px 25px;
-            border-radius: 25px;
-            text-decoration: none;
-            display: inline-block;
-        }
+.hero h3 {
+    color: #e1d5ff;
+}
 
-        section {
-            padding: 65px 10%;
-            text-align: center;
-        }
+.hero p {
+    max-width: 600px;
+    margin: 15px auto 25px;
+}
 
-        section h2 {
-            color: #6545a5;
-            margin-bottom: 25px;
-            font-size: 30px;
-        }
+.btn {
+    display: inline-block;
+    background: #d9c8ff;
+    color: #30204f;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+}
 
-        .card {
-            background: white;
-            padding: 25px;
-            margin: 15px auto;
-            max-width: 650px;
-            border-radius: 15px;
-            box-shadow: 0 4px 15px #ddd;
-        }
+section {
+    padding: 75px 10%;
+    text-align: center;
+}
 
-        .skills {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
+section h2 {
+    color: #7650bd;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
 
-        .skills span {
-            background: #e4dcff;
-            padding: 12px 22px;
-            border-radius: 20px;
-        }
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px #e5def3;
+    max-width: 750px;
+    margin: 15px auto;
+}
 
-        footer {
-            background: #29204f;
-            color: white;
-            padding: 25px;
-            text-align: center;
-        }
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
 
-        @media(max-width:600px) {
-            header {
-                justify-content: center;
-                gap: 15px;
-            }
+.skills span {
+    background: #eee7ff;
+    color: #6543a5;
+    padding: 12px 24px;
+    border-radius: 25px;
+}
 
-            .hero h1 {
-                font-size: 30px;
-            }
-        }
-    </style>
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px #e5def3;
+}
+
+.contact a {
+    color: #7650bd;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    background: #30204f;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
 </head>
 
 <body>
 
 <header>
-    <h2>Maria Liaqat</h2>
+    <div class="logo">Maria Liaqat</div>
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
     </nav>
 </header>
 
 <div class="hero" id="home">
-    <h1>Hello, I'm Maria Liaqat</h1>
-    <p>Software Engineering Student | Aspiring Developer</p>
+    <h3>WELCOME TO MY PORTFOLIO</h3>
+    <h1>Hi, I'm Maria Liaqat</h1>
+    <h3>Software Engineering Student</h3>
+    <p>
+        I am passionate about technology, web development,
+        mobile applications and learning new programming skills.
+    </p>
     <a href="#about" class="btn">Explore My Portfolio</a>
+    <a href="#contact" class="btn">Contact Me</a>
 </div>
 
 <section id="about">
     <h2>About Me</h2>
     <div class="card">
         <p>
-            I am a Software Engineering student passionate
-            about technology, web development and programming.
-            I enjoy learning new skills and creating
-            useful digital projects.
+            I am Maria Liaqat, a BS Software Engineering student
+            currently in my 7th semester. I have an interest in
+            software development, web technologies and mobile
+            application development. I enjoy learning new skills
+            and creating useful digital projects.
         </p>
     </div>
 </section>
@@ -159,30 +217,53 @@
         <span>Dart</span>
         <span>JavaScript</span>
         <span>Programming</span>
+        <span>GitHub</span>
     </div>
 </section>
 
 <section id="projects">
     <h2>My Projects</h2>
+    <div class="project-grid">
+        <div class="project">
+            <h3>Foodie App</h3>
+            <p>Food delivery mobile application UI developed using Flutter.</p>
+        </div>
 
-    <div class="card">
-        <h3>Foodie App</h3>
-        <p>A food delivery mobile application UI
-        developed using Flutter.</p>
-    </div>
+        <div class="project">
+            <h3>E-Commerce Website</h3>
+            <p>Online shopping website project with responsive design.</p>
+        </div>
 
-    <div class="card">
-        <h3>E-Commerce Website</h3>
-        <p>A responsive online shopping website
-        project with product and shopping features.</p>
+        <div class="project">
+            <h3>Personal Portfolio</h3>
+            <p>A personal website to showcase my skills and projects.</p>
+        </div>
     </div>
 </section>
 
-<section id="contact">
+<section id="education">
+    <h2>Education</h2>
+    <div class="card">
+        <h3>BS Software Engineering</h3>
+        <p>Currently studying - 7th Semester</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
     <h2>Contact Me</h2>
     <div class="card">
-        <p>Email: Add your email address here</p>
-        <p>GitHub: marialiaqat976-crypto</p>
+        <p>Email:
+            <a href="mailto:marialiaqat706@gmail.com">
+            marialiaqat706@gmail.com</a>
+        </p>
+        <p>LinkedIn:
+            <a href="https://linkedin.com/in/maria-liaqat-6046a5413" target="_blank">
+            Visit My LinkedIn Profile</a>
+        </p>
+        <p>GitHub:
+            <a href="https://github.com/marialiaqat976-crypto" target="_blank">
+            Visit My GitHub</a>
+        </p>
     </div>
 </section>
 
@@ -192,4 +273,3 @@
 
 </body>
 </html>
-
