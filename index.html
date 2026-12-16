@@ -166,6 +166,39 @@ footer {
         padding: 55px 6%;
     }
 }
+ .hero {
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 35px;
+    min-height: 600px;
+    text-align: left;
+}
+
+.hero-content {
+    max-width: 55%;
+}
+
+.hero-image img {
+    width: 350px;
+    max-width: 100%;
+    border-radius: 25px;
+    box-shadow: 0 0 30px #a855f7;
+}
+
+@media(max-width: 650px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-image img {
+        width: 260px;
+    }
+}   
 </style>
 </head>
 
@@ -184,6 +217,7 @@ footer {
 </header>
 
 <div class="hero" id="home">
+    <div class="hero-content">
     <h3>WELCOME TO MY PORTFOLIO</h3>
     <h1>Hi, I'm Maria Liaqat</h1>
     <h3>Software Engineering Student</h3>
@@ -193,6 +227,10 @@ footer {
     </p>
     <a href="#about" class="btn">Explore My Portfolio</a>
     <a href="#contact" class="btn">Contact Me</a>
+</div>
+
+<div class="hero-image">
+    <img src="hero.png" alt="Portfolio illustration">
 </div>
 
 <section id="about">
