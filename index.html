@@ -169,9 +169,15 @@ footer {
  .hero {
     flex-direction: row;
     justify-content: space-around;
+    align-items: center;
     gap: 35px;
     min-height: 600px;
     text-align: left;
+    padding: 70px 40px;
+}
+
+.hero h1 {
+    font-size: 36px;
 }
 
 .hero-content {
@@ -179,11 +185,14 @@ footer {
 }
 
 .hero-image img {
+    display: block;
     width: 350px;
     max-width: 100%;
     border-radius: 25px;
     box-shadow: 0 0 30px #a855f7;
 }
+
+
 
 @media(max-width: 650px) {
     .hero {
@@ -232,7 +241,7 @@ footer {
 <div class="hero-image">
     <img src="hero.png" alt="Portfolio illustration">
 </div>
-
+</div>
 <section id="about">
     <h2>About Me</h2>
     <div class="card">
